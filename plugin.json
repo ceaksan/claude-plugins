@@ -1,0 +1,61 @@
+{
+  "name": "leetty-stack",
+  "version": "1.0.0",
+  "description": "Complete Django + React + Railway development stack with skills, hooks, and tools for production-grade applications",
+  "author": "Ceyhun Aksan",
+  "repository": "https://github.com/ceaksan/leetty-stack-plugin",
+  "license": "MIT",
+  "tags": [
+    "django",
+    "react",
+    "railway",
+    "postgresql",
+    "tailwind",
+    "zustand",
+    "production",
+    "full-stack"
+  ],
+  "components": {
+    "skills": [
+      "skills/coding-standards",
+      "skills/django-ops",
+      "skills/react-patterns",
+      "skills/db-schema-design"
+    ],
+    "hooks": "hooks/settings.json",
+    "commands": [
+      "commands/migrate.md",
+      "commands/fix.md",
+      "commands/refactor.md",
+      "commands/review.md",
+      "commands/roadmap-update.md"
+    ]
+  },
+  "requirements": {
+    "python": ">=3.10",
+    "node": ">=18.0.0",
+    "tools": {
+      "ruff": ">=0.1.0",
+      "railway": ">=3.0.0"
+    }
+  },
+  "configuration": {
+    "recommendedMcpServers": [
+      {
+        "name": "postgres",
+        "description": "Direct PostgreSQL database queries",
+        "command": "npx",
+        "args": ["-y", "@modelcontextprotocol/server-postgres", "${DATABASE_URL}"]
+      },
+      {
+        "name": "railway",
+        "description": "Railway deployment and logs",
+        "command": "npx",
+        "args": ["-y", "@railway/mcp-server"]
+      }
+    ]
+  },
+  "postInstall": {
+    "message": "✅ Leetty Stack installed!\n\n📚 Quick Start:\n1. Set DATABASE_URL environment variable\n2. Install ruff: pip3 install ruff\n3. Authenticate Railway: railway login\n4. Read docs/SETUP.md for complete setup\n\n🚀 Features:\n- 4 Auto-triggered Skills (Django, React, DB, Coding Standards)\n- 3 Quality Hooks (Auto-format, Safety, P0 Rules)\n- 5 Slash Commands (/migrate, /fix, /refactor, /review, /roadmap-update)\n- PostgreSQL & Railway MCP integration\n\nRun /help leetty-stack for details"
+  }
+}

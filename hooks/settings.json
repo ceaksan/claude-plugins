@@ -1,0 +1,39 @@
+{
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "Bash",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "jq -r '.tool_input.command' | python3 -c \"\nimport sys\nimport json\n\ncommand = sys.stdin.read().strip()\n\n# Dangerous patterns that should be blocked\ndangerous_patterns = [\n    ('railway run python manage.py migrate', 'Use: railway ssh /opt/venv/bin/python manage.py migrate'),\n    ('railway run ./venv/bin/python', 'Use: railway ssh /opt/venv/bin/python'),\n    ('DROP DATABASE', 'Dropping databases is forbidden in production'),\n    ('TRUNCATE TABLE', 'Truncating tables is forbidden in production'),\n    ('manage.py flush', 'Database flush is forbidden in production'),\n    ('git push --force origin main', 'Force push to main branch is forbidden'),\n    ('git push --force origin master', 'Force push to master branch is forbidden'),\n    ('rm -rf /', 'Recursive force delete from root is forbidden'),\n]\n\nfor pattern, message in dangerous_patterns:\n    if pattern.lower() in command.lower():\n        print(json.dumps({\n            'systemMessage': f'🚫 BLOCKED: {message}',\n            'shouldBlock': True\n        }))\n        sys.exit(2)  # Exit code 2 blocks the command\n\nprint(json.dumps({'shouldBlock': False}))\n\"",
+            "description": "Production Safety Guard - Blocks dangerous Railway and database commands"
+          }
+        ]
+      }
+    ],
+    "PostToolUse": [
+      {
+        "matcher": "Edit|Write",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "jq -r '.tool_input.file_path' | { read file; if echo \"$file\" | grep -qE '\\.py$'; then ruff format \"$file\" 2>/dev/null || true; fi; }",
+            "description": "Auto-format Python files with ruff"
+          },
+          {
+            "type": "command",
+            "command": "jq -r '.tool_input.file_path' | { read file; if echo \"$file\" | grep -qE '\\.(jsx?|tsx?)$'; then npx eslint --fix \"$file\" 2>/dev/null || true; fi; }",
+            "description": "Auto-format JavaScript/TypeScript files with eslint"
+          },
+          {
+            "type": "agent",
+            "prompt": "Quality Gate Check:\n\n1. P0 RULES VIOLATIONS (BLOCK IF FOUND):\n   - Hardcoded text (use t('key') or translations instead)\n   - Emojis in code (use icon libraries like Lucide)\n   - Text separators like '•' or '|' (use CSS dividers)\n   - Invalid HTML nesting (e.g., <p><div>, block elements in inline)\n   - Missing data-testid on <div> and <section> elements\n\n2. LINE LENGTH (WARN IF EXCEEDED):\n   - Python files (.py): MAX 88 characters\n   - JavaScript/React (.js, .jsx, .ts, .tsx): MAX 100 characters\n   - Exceptions: URLs, imports, long strings are allowed\n\n3. CHECKS TO PERFORM:\n   - Read the modified file\n   - Check for P0 violations\n   - Check line length compliance\n   - If violations found, output warning with line numbers\n   - If everything OK, output brief 'OK' message\n\nReturn format:\n✅ Quality Gate: OK\nor\n⚠️ Quality Gate: [specific issues with line numbers]",
+            "description": "Enforce P0 coding rules and line length limits",
+            "model": "haiku"
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,9 +1,9 @@
 {
-  "name": "leetty-stack",
+  "name": "django-react-railway-stack",
   "version": "1.0.0",
-  "description": "Complete Django + React + Railway development stack with skills, hooks, and tools for production-grade applications",
-  "author": "Ceyhun Aksan",
-  "repository": "https://github.com/ceaksan/leetty-stack-plugin",
+  "description": "Production-ready Django + React + Railway development stack with auto-triggered skills, quality hooks, and workflow commands",
+  "author": "DNOMIA",
+  "repository": "https://github.com/dnomia/django-react-railway-stack",
   "license": "MIT",
   "tags": [
     "django",
@@ -56,6 +56,6 @@
     ]
   },
   "postInstall": {
-    "message": "✅ Leetty Stack installed!\n\n📚 Quick Start:\n1. Set DATABASE_URL environment variable\n2. Install ruff: pip3 install ruff\n3. Authenticate Railway: railway login\n4. Read docs/SETUP.md for complete setup\n\n🚀 Features:\n- 4 Auto-triggered Skills (Django, React, DB, Coding Standards)\n- 3 Quality Hooks (Auto-format, Safety, P0 Rules)\n- 5 Slash Commands (/migrate, /fix, /refactor, /review, /roadmap-update)\n- PostgreSQL & Railway MCP integration\n\nRun /help leetty-stack for details"
+    "message": "✅ Django React Railway Stack installed!\n\n📚 Quick Start:\n1. Set DATABASE_URL environment variable\n2. Install ruff: pip3 install ruff\n3. Authenticate Railway: railway login\n4. Read docs/SETUP.md for complete setup\n\n🚀 Features:\n- 4 Auto-triggered Skills (Django, React, DB, Coding Standards)\n- 3 Quality Hooks (Auto-format, Safety, Best Practices)\n- 5 Slash Commands (/migrate, /fix, /refactor, /review, /roadmap-update)\n- PostgreSQL & Railway MCP integration\n\nRun /help django-react-railway-stack for details"
   }
 }

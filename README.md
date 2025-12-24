@@ -1,4 +1,4 @@
-# Leetty Stack Plugin
+# Django React Railway Stack Plugin
 
 **Complete Django + React + Railway development stack for Claude Code**
 
@@ -44,10 +44,10 @@ node >= 18.0.0
 
 ```bash
 # Option 1: From GitHub (when published)
-/plugin install ceaksan/leetty-stack
+/plugin install dnomia/django-react-railway-stack
 
 # Option 2: From local directory
-/plugin install ~/Desktop/leetty-stack-plugin
+/plugin install ~/Desktop/django-react-railway-stack-plugin
 ```
 
 ### Post-Installation Setup
@@ -230,7 +230,7 @@ You can customize the plugin by editing:
 
 ```bash
 # 1. Install plugin
-/plugin install ceaksan/leetty-stack
+/plugin install dnomia/django-react-railway-stack
 
 # 2. Link Railway project
 railway link
@@ -280,13 +280,13 @@ Contributions welcome! This plugin was extracted from the Leetty project.
 
 ```bash
 # Clone repository
-git clone https://github.com/ceaksan/leetty-stack-plugin
-cd leetty-stack-plugin
+git clone https://github.com/dnomia/django-react-railway-stack-plugin
+cd django-react-railway-stack-plugin
 
 # Make changes to skills, hooks, or commands
 
 # Test locally
-/plugin install ~/path/to/leetty-stack-plugin
+/plugin install ~/path/to/django-react-railway-stack-plugin
 
 # Validate
 /plugin validate
@@ -314,21 +314,21 @@ cd leetty-stack-plugin
 
 ## 📝 License
 
-MIT © Ceyhun Aksan
+MIT © DNOMIA
 
 ---
 
 ## 🔗 Links
 
-- **Repository:** https://github.com/ceaksan/leetty-stack-plugin
-- **Issues:** https://github.com/ceaksan/leetty-stack-plugin/issues
-- **Leetty Project:** https://github.com/ceaksan/leetty
+- **Repository:** https://github.com/dnomia/django-react-railway-stack-plugin
+- **Issues:** https://github.com/dnomia/django-react-railway-stack-plugin/issues
+- **Leetty Project:** https://github.com/dnomia/leetty
 - **Claude Code Docs:** https://code.claude.com/docs
 
 ---
 
 ## 🎉 Credits
 
-Built with ❤️ by [Ceyhun Aksan](https://github.com/ceaksan) for the Leetty project.
+Built with ❤️ by [DNOMIA](https://github.com/dnomia) for the Leetty project.
 
 Extracted from production-tested development workflows used in building a full-stack marketplace application.

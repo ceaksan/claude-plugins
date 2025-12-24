@@ -1,4 +1,4 @@
-# Leetty Stack Plugin - Complete Setup Guide
+# Django React Railway Stack Plugin - Complete Setup Guide
 
 ## 📋 Prerequisites
 
@@ -36,10 +36,10 @@ sudo apt install postgresql-client  # Linux
 
 ```bash
 # From GitHub (when published)
-/plugin install ceaksan/leetty-stack
+/plugin install dnomia/django-react-railway-stack
 
 # From local directory (for development)
-/plugin install ~/path/to/leetty-stack-plugin
+/plugin install ~/path/to/django-react-railway-stack-plugin
 ```
 
 ### Step 2: Verify Installation
@@ -49,7 +49,7 @@ sudo apt install postgresql-client  # Linux
 /plugin list
 
 # Should show:
-# ✓ leetty-stack (1.0.0)
+# ✓ django-react-railway-stack (1.0.0)
 #   - 4 skills
 #   - 3 hooks
 #   - 5 commands
@@ -216,7 +216,7 @@ railway run python manage.py migrate
 Use this checklist to verify complete setup:
 
 ### Plugin Components
-- [ ] Plugin installed (`/plugin list` shows leetty-stack)
+- [ ] Plugin installed (`/plugin list` shows django-react-railway-stack)
 - [ ] 4 skills loaded (coding-standards, django-ops, react-patterns, db-schema-design)
 - [ ] 3 hooks active (auto-format, production-safety, quality-gate)
 - [ ] 5 slash commands available (/migrate, /fix, /refactor, /review, /roadmap-update)
@@ -261,11 +261,11 @@ Use this checklist to verify complete setup:
 
 ```bash
 # Check plugin directory structure
-/plugin validate ~/path/to/leetty-stack-plugin
+/plugin validate ~/path/to/django-react-railway-stack-plugin
 
 # Re-install
-/plugin uninstall leetty-stack
-/plugin install ~/path/to/leetty-stack-plugin
+/plugin uninstall django-react-railway-stack
+/plugin install ~/path/to/django-react-railway-stack-plugin
 ```
 
 ### Skills Not Triggering
@@ -274,7 +274,7 @@ Use this checklist to verify complete setup:
 # Check skills are loaded
 /context
 
-# Should show leetty-stack skills in output
+# Should show django-react-railway-stack skills in output
 # If not, restart Claude Code
 ```
 
@@ -323,12 +323,12 @@ railway link
 
 ```bash
 # Check commands directory
-ls -la ~/.claude/plugins/leetty-stack/commands/
+ls -la ~/.claude/plugins/django-react-railway-stack/commands/
 
 # Should show: fix.md, migrate.md, refactor.md, review.md, roadmap-update.md
 
 # Re-install plugin if missing
-/plugin install ceaksan/leetty-stack --force
+/plugin install dnomia/django-react-railway-stack --force
 ```
 
 ---
@@ -342,10 +342,10 @@ ls -la ~/.claude/plugins/leetty-stack/commands/
 /plugin update
 
 # Update specific plugin
-/plugin update leetty-stack
+/plugin update django-react-railway-stack
 
 # Force reinstall
-/plugin install ceaksan/leetty-stack --force
+/plugin install dnomia/django-react-railway-stack --force
 ```
 
 ### Update Dependencies
@@ -385,8 +385,8 @@ After successful setup:
    - Manage Railway with Railway MCP
 
 4. **Join Community:**
-   - Star the repo: https://github.com/ceaksan/leetty-stack-plugin
-   - Report issues: https://github.com/ceaksan/leetty-stack-plugin/issues
+   - Star the repo: https://github.com/dnomia/django-react-railway-stack-plugin
+   - Report issues: https://github.com/dnomia/django-react-railway-stack-plugin/issues
    - Contribute: Fork and submit PRs
 
 ---
@@ -406,8 +406,8 @@ After successful setup:
 
 ## 📞 Support
 
-- **Issues:** https://github.com/ceaksan/leetty-stack-plugin/issues
-- **Discussions:** https://github.com/ceaksan/leetty-stack-plugin/discussions
+- **Issues:** https://github.com/dnomia/django-react-railway-stack-plugin/issues
+- **Discussions:** https://github.com/dnomia/django-react-railway-stack-plugin/discussions
 - **Claude Code Docs:** https://code.claude.com/docs
 - **Email:** c.aksan@gmail.com
 

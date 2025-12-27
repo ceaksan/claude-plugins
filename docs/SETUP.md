@@ -36,7 +36,7 @@ sudo apt install postgresql-client  # Linux
 
 ```bash
 # From GitHub (when published)
-/plugin install dnomia/django-react-railway-stack
+/plugin install ceaksan/django-react-railway-stack
 
 # From local directory (for development)
 /plugin install ~/path/to/django-react-railway-stack-plugin
@@ -328,7 +328,7 @@ ls -la ~/.claude/plugins/django-react-railway-stack/commands/
 # Should show: fix.md, migrate.md, refactor.md, review.md, roadmap-update.md
 
 # Re-install plugin if missing
-/plugin install dnomia/django-react-railway-stack --force
+/plugin install ceaksan/django-react-railway-stack --force
 ```
 
 ---
@@ -345,7 +345,7 @@ ls -la ~/.claude/plugins/django-react-railway-stack/commands/
 /plugin update django-react-railway-stack
 
 # Force reinstall
-/plugin install dnomia/django-react-railway-stack --force
+/plugin install ceaksan/django-react-railway-stack --force
 ```
 
 ### Update Dependencies
@@ -385,8 +385,8 @@ After successful setup:
    - Manage Railway with Railway MCP
 
 4. **Join Community:**
-   - Star the repo: https://github.com/dnomia/django-react-railway-stack-plugin
-   - Report issues: https://github.com/dnomia/django-react-railway-stack-plugin/issues
+   - Star the repo: https://github.com/ceaksan/django-react-railway-stack-plugin
+   - Report issues: https://github.com/ceaksan/django-react-railway-stack-plugin/issues
    - Contribute: Fork and submit PRs
 
 ---
@@ -406,10 +406,10 @@ After successful setup:
 
 ## 📞 Support
 
-- **Issues:** https://github.com/dnomia/django-react-railway-stack-plugin/issues
-- **Discussions:** https://github.com/dnomia/django-react-railway-stack-plugin/discussions
+- **Issues:** https://github.com/ceaksan/django-react-railway-stack-plugin/issues
+- **Discussions:** https://github.com/ceaksan/django-react-railway-stack-plugin/discussions
 - **Claude Code Docs:** https://code.claude.com/docs
-- **Email:** c.aksan@gmail.com
+- **Email:** your-email@example.com
 
 ---
 

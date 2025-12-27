@@ -2,8 +2,8 @@
   "name": "django-react-railway-stack",
   "version": "1.0.0",
   "description": "Production-ready Django + React + Railway development stack with auto-triggered skills, quality hooks, and workflow commands",
-  "author": "DNOMIA",
-  "repository": "https://github.com/dnomia/django-react-railway-stack",
+  "author": "Ceyhun Aksan",
+  "repository": "https://github.com/ceaksan/claude-plugins",
   "license": "MIT",
   "tags": [
     "django",
@@ -45,13 +45,20 @@
         "name": "postgres",
         "description": "Direct PostgreSQL database queries",
         "command": "npx",
-        "args": ["-y", "@modelcontextprotocol/server-postgres", "${DATABASE_URL}"]
+        "args": [
+          "-y",
+          "@modelcontextprotocol/server-postgres",
+          "${DATABASE_URL}"
+        ]
       },
       {
         "name": "railway",
         "description": "Railway deployment and logs",
         "command": "npx",
-        "args": ["-y", "@railway/mcp-server"]
+        "args": [
+          "-y",
+          "@railway/mcp-server"
+        ]
       }
     ]
   },

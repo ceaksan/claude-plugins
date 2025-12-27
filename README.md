@@ -44,10 +44,10 @@ node >= 18.0.0
 
 ```bash
 # Option 1: From GitHub (when published)
-/plugin install dnomia/django-react-railway-stack
+/plugin install ceaksan/django-react-railway-stack
 
 # Option 2: From local directory
-/plugin install ~/Desktop/django-react-railway-stack-plugin
+/plugin install ~/path/to/django-react-railway-stack-plugin
 ```
 
 ### Post-Installation Setup
@@ -230,7 +230,7 @@ You can customize the plugin by editing:
 
 ```bash
 # 1. Install plugin
-/plugin install dnomia/django-react-railway-stack
+/plugin install ceaksan/django-react-railway-stack
 
 # 2. Link Railway project
 railway link
@@ -274,13 +274,13 @@ railway run python manage.py flush
 
 ## 🤝 Contributing
 
-Contributions welcome! This plugin was extracted from the Leetty project.
+Contributions welcome! This plugin provides a complete stack for Django + React development.
 
 ### Development
 
 ```bash
 # Clone repository
-git clone https://github.com/dnomia/django-react-railway-stack-plugin
+git clone https://github.com/ceaksan/django-react-railway-stack-plugin
 cd django-react-railway-stack-plugin
 
 # Make changes to skills, hooks, or commands
@@ -314,21 +314,20 @@ cd django-react-railway-stack-plugin
 
 ## 📝 License
 
-MIT © DNOMIA
+MIT © Ceyhun Aksan
 
 ---
 
 ## 🔗 Links
 
-- **Repository:** https://github.com/dnomia/django-react-railway-stack-plugin
-- **Issues:** https://github.com/dnomia/django-react-railway-stack-plugin/issues
-- **Leetty Project:** https://github.com/dnomia/leetty
+- **Repository:** https://github.com/ceaksan/claude-plugins
+- **Issues:** https://github.com/ceaksan/claude-plugins/issues
 - **Claude Code Docs:** https://code.claude.com/docs
 
 ---
 
 ## 🎉 Credits
 
-Built with ❤️ by [DNOMIA](https://github.com/dnomia) for the Leetty project.
+Built with ❤️ for the community.
 
-Extracted from production-tested development workflows used in building a full-stack marketplace application.
+Extracted from production-tested development workflows used in building full-stack applications.

@@ -6,9 +6,7 @@
 - ✓ Hugging Face - ML models, datasets, papers
 - ✓ Cloudflare - Workers, R2, D1, KV management
 - ✓ Figma - Design to code, screenshots
-- ✓ Notion - Documentation search
 - ✓ Sentry - Error monitoring, traces
-- ⚠️ Stripe - Payment data (needs authentication)
 
 ### Stdio-Based (Needs Setup)
 - PostgreSQL MCP - Direct database queries
@@ -33,8 +31,8 @@ railway variables | grep DATABASE_URL
 Add to `~/.zshrc` (or `~/.bashrc` for bash):
 
 ```bash
-# Leetty Production Database (Read-Only recommended)
-export LEETTY_DATABASE_URL="postgresql://user:password@host:port/database"
+# Production Database (Read-Only recommended)
+export DATABASE_URL="postgresql://user:password@host:port/database"
 ```
 
 ### 3. Reload Shell
@@ -46,7 +44,7 @@ source ~/.zshrc  # or source ~/.bashrc
 ### 4. Verify
 
 ```bash
-echo $LEETTY_DATABASE_URL
+echo $DATABASE_URL
 ```
 
 ---
@@ -67,12 +65,12 @@ If not logged in:
 railway login
 ```
 
-### 2. Link to Leetty Project (if needed)
+### 2. Link to Project (if needed)
 
 ```bash
-cd ~/Desktop/leetty
+cd ~/path/to/django-react-railway-stack
 railway link
-# Select: ceaksan/leetty
+# Select: ceaksan/django-react-railway-stack
 ```
 
 ---
@@ -101,7 +99,7 @@ You should see all 8 servers:
 ```sql
 -- Create read-only user on Railway PostgreSQL
 CREATE USER claude_readonly WITH PASSWORD 'secure_password';
-GRANT CONNECT ON DATABASE leetty TO claude_readonly;
+GRANT CONNECT ON DATABASE your_database TO claude_readonly;
 GRANT USAGE ON SCHEMA public TO claude_readonly;
 GRANT SELECT ON ALL TABLES IN SCHEMA public TO claude_readonly;
 ALTER DEFAULT PRIVILEGES IN SCHEMA public GRANT SELECT ON TABLES TO claude_readonly;
@@ -109,7 +107,7 @@ ALTER DEFAULT PRIVILEGES IN SCHEMA public GRANT SELECT ON TABLES TO claude_reado
 
 Then use this connection string:
 ```bash
-export LEETTY_DATABASE_URL="postgresql://claude_readonly:secure_password@host:port/database"
+export DATABASE_URL="postgresql://claude_readonly:secure_password@host:port/database"
 ```
 
 ### Why Read-Only?
@@ -157,10 +155,10 @@ export LEETTY_DATABASE_URL="postgresql://claude_readonly:secure_password@host:po
 
 ```bash
 # Test connection manually
-psql "$LEETTY_DATABASE_URL" -c "SELECT 1;"
+psql "$DATABASE_URL" -c "SELECT 1;"
 
 # Check environment variable is set
-echo $LEETTY_DATABASE_URL
+echo $DATABASE_URL
 
 # Restart Claude Code
 ```
@@ -173,7 +171,7 @@ railway logout
 railway login
 
 # Link to project
-cd ~/Desktop/leetty
+cd ~/path/to/your-project
 railway link
 
 # Verify
@@ -195,7 +193,7 @@ claude mcp restart railway
 
 ## Next Steps
 
-1. ✅ Set `LEETTY_DATABASE_URL` environment variable
+1. ✅ Set `DATABASE_URL` environment variable
 2. ✅ Verify Railway CLI authentication
 3. ✅ Restart Claude Code
 4. ✅ Test with `claude mcp list`

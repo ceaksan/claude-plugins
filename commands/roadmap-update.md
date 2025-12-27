@@ -4,7 +4,7 @@ description: Update GitHub Project Roadmap based on recent commits
 
 # Roadmap Update Command
 
-Update the GitHub Project #5 roadmap based on recent git commits. This command analyzes commits, identifies significant changes, and creates or updates issues in the `ceaksan/leettycom-roadmap` repository.
+Update the GitHub Project Roadmap based on recent git commits. This command analyzes commits, identifies significant changes, and creates or updates issues in the `ceaksan/django-react-railway-stack` repository.
 
 ## Usage
 
@@ -37,7 +37,7 @@ git log --since="$ARGUMENTS" --oneline
 Retrieve current roadmap items to avoid duplicates:
 
 ```bash
-gh project item-list 5 --owner ceaksan --format json --limit 100 > project_items.json
+gh project item-list <PROJECT_ID> --owner your-username --format json --limit 100 > project_items.json
 ```
 
 ### Step 3: Analyze and Compare
@@ -53,7 +53,7 @@ gh project item-list 5 --owner ceaksan --format json --limit 100 > project_items
 
 **SECURITY & PRIVACY CHECK:**
 - ❌ Never include: API keys, internal endpoints, user PII, infrastructure secrets
-- ✅ Use general terms: "Payment Integration" not "Iyzico Secret Key Update"
+- ✅ Use general terms: "Payment Integration" not "Specific Vendor Secret Key Update"
 - ✅ Public-safe descriptions only
 
 ### Step 4: Execute Updates
@@ -64,7 +64,7 @@ Create issue in roadmap repository:
 
 ```bash
 gh issue create \
-  --repo ceaksan/leettycom-roadmap \
+  --repo your-username/your-repo \
   --title "English Title" \
   --body "English Description
 
@@ -79,11 +79,11 @@ TR: Türkçe Açıklama" \
 **Example:**
 ```bash
 gh issue create \
-  --repo ceaksan/leettycom-roadmap \
-  --title "Add OTO Shipping Integration" \
-  --body "Integrate OTO (On The Road) shipping API for automated order fulfillment and tracking.
+  --repo your-username/your-repo \
+  --title "Add Shipping Integration" \
+  --body "Integrate Shipping Provider API for automated order fulfillment and tracking.
 
-TR: Otomatik sipariş karşılama ve takip için OTO (On The Road) kargo API entegrasyonu." \
+TR: Otomatik sipariş karşılama ve takip için Kargo API entegrasyonu." \
   --project "Roadmap"
 ```
 
@@ -94,7 +94,7 @@ Update status if commit reflects completion:
 1. Find Item ID from project_items.json
 2. Get field IDs:
    ```bash
-   gh project field-list 5 --owner ceaksan
+   gh project field-list <PROJECT_ID> --owner your-username
    ```
 3. Update status:
    ```bash
@@ -163,5 +163,5 @@ Expected actions:
 
 If `gh` command fails:
 - Check GitHub CLI authentication: `gh auth status`
-- Verify project exists: `gh project list --owner ceaksan`
-- Ensure repo access: `gh repo view ceaksan/leettycom-roadmap`
+- Verify project exists: `gh project list --owner your-username`
+- Ensure repo access: `gh repo view your-username/your-repo`

@@ -2,7 +2,10 @@
   "name": "django-react-railway-stack",
   "version": "1.0.0",
   "description": "Production-ready Django + React + Railway development stack with auto-triggered skills, quality hooks, and workflow commands",
-  "author": "Ceyhun Aksan",
+  "author": {
+    "name": "Ceyhun Aksan",
+    "email": "ceaksan@dnomia.com"
+  },
   "repository": "https://github.com/ceaksan/claude-plugins",
   "license": "MIT",
   "tags": [

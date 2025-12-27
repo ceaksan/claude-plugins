@@ -1,0 +1,38 @@
+{
+  "name": "ceaksan-plugins",
+  "owner": {
+    "name": "Ceyhun Aksan",
+    "email": "ceaksan@dnomia.com"
+  },
+  "metadata": {
+    "description": "Production-ready plugins for Claude Code, designed to enhance full-stack development workflows",
+    "version": "1.0.0",
+    "pluginRoot": "./"
+  },
+  "plugins": [
+    {
+      "name": "django-react-railway-stack",
+      "source": "./django-react-railway-stack",
+      "description": "Production-ready Django + React + Railway development stack with auto-triggered skills, quality hooks, and workflow commands",
+      "version": "1.0.0",
+      "author": {
+        "name": "Ceyhun Aksan",
+        "email": "ceaksan@dnomia.com"
+      },
+      "homepage": "https://github.com/ceaksan/claude-plugins",
+      "repository": "https://github.com/ceaksan/claude-plugins",
+      "license": "MIT",
+      "keywords": [
+        "django",
+        "react",
+        "railway",
+        "postgresql",
+        "tailwind",
+        "zustand",
+        "production",
+        "full-stack"
+      ],
+      "category": "development"
+    }
+  ]
+}
